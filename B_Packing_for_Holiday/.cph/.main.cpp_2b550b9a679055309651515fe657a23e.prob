@@ -1,0 +1,1 @@
+{"name":"Local: main","url":"/Users/kaneki/kaneki/Beginners_vjudge/B_Packing_for_Holiday/main.cpp","tests":[{"id":1778226388357,"input":"8 4\n3 2 4 5 1 1 5 3\n2 4\n5 6\n1 8\n3 3\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/kaneki/kaneki/Beginners_vjudge/B_Packing_for_Holiday/main.cpp","group":"local","local":true}
